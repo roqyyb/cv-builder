@@ -1,0 +1,25 @@
+import "../styles/Header.css";
+
+export default function Header() {
+  return (
+    <header>
+      <div id="header">
+        <div id="logo">
+          <img
+            src="https://img.icons8.com/?size=100&id=23877&format=png&color=000000"
+            alt="logo"
+          />
+          <h1>CV Builder</h1>
+        </div>
+        <button>
+          {" "}
+          <img
+            src="https://img.icons8.com/?size=100&id=sXUnPq4XYR1D&format=png&color=000000"
+            alt=""
+          />
+          Download PDF
+        </button>
+      </div>
+    </header>
+  );
+}

@@ -1,0 +1,9 @@
+#app-wrapper {
+  margin: 0 auto;
+  border: 1px solid green;
+  max-width: 1300px;
+}
+
+img {
+  max-width: 100%;
+}

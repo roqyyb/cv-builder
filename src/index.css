@@ -6,6 +6,12 @@
   margin: 0;
 }
 
+:root {
+  --bodyGray: #717182;
+}
+hmtl {
+  font-size: 16px;
+}
 body {
   font-size: 1.2rem;
   line-height: 1.6;
@@ -18,4 +24,5 @@ h2,
 h3,
 h4 {
   font-family: serif;
+  color: black;
 }

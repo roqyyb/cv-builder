@@ -2,6 +2,7 @@ header {
   height: 60px;
   border-bottom: 1px solid #ccc;
   margin-bottom: 1rem;
+  background: white;
 }
 
 #header {
@@ -26,7 +27,7 @@ header {
 }
 
 #logo h1 {
-  font-size: 1.5rem;
+  font-size: 1.4rem;
 }
 
 header button {
@@ -34,14 +35,14 @@ header button {
   border-radius: 5px;
   background: white;
   outline: none;
-  border-width: 1px;
+  border: 1px solid #dbdbdb;
   display: flex;
   align-items: center;
   font-size: 0.8rem;
   gap: 0.5rem;
 }
 header button:hover {
-  background: lightgray;
+  background: #dbdbdb;
 }
 header button img {
   height: 20px;

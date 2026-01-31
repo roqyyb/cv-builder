@@ -28,7 +28,7 @@ export default function WorkExperience({ onDelete }) {
         <textarea
           name=""
           id="description"
-          placeholder=" Key responsibilities and achievements..."
+          placeholder="Key responsibilities and achievements..."
         ></textarea>
       </div>
 

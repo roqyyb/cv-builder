@@ -11,12 +11,12 @@ section #add-btn {
   color: white;
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 1rem;
   font-weight: bold;
 }
 
 section #add-btn span {
-  font-size: 1rem;
+  font-size: 1.2rem;
 }
 
 section #add-btn:hover {

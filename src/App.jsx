@@ -3,16 +3,24 @@ import "./App.css";
 import PersonalInfo from "./components/PersonalInfo";
 import WorkExperienceList from "./components/WorkExperienceList";
 import EducationList from "./components/EducationList";
+import Skills from "./components/Skills";
+import Output from "./components/Output";
 
 function App() {
   return (
     <div>
       <Header />
-      <main id="app-wrapper">
-        <PersonalInfo />
-        <WorkExperienceList />
-        <EducationList />
-      </main>
+      <div id="app-wrapper">
+        <main>
+          <PersonalInfo />
+          <WorkExperienceList />
+          <EducationList />
+          <Skills />
+        </main>
+        <aside>
+          <Output />
+        </aside>
+      </div>
     </div>
   );
 }

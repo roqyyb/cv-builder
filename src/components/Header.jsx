@@ -1,8 +1,12 @@
 import "../styles/Header.css";
 
 export default function Header() {
+  function handlePrint() {
+    window.print();
+  }
+
   return (
-    <header>
+    <header className="main-header">
       <div id="header">
         <div id="logo">
           <img
@@ -11,7 +15,7 @@ export default function Header() {
           />
           <h1>CV Builder</h1>
         </div>
-        <button>
+        <button onClick={handlePrint}>
           {" "}
           <img
             src="https://img.icons8.com/?size=100&id=sXUnPq4XYR1D&format=png&color=000000"

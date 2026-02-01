@@ -1,0 +1,84 @@
+#content-to-print {
+  padding: 1.5rem;
+  background-color: white;
+  border-radius: 8px;
+}
+
+#content-to-print h2.name {
+  font-size: 1.4rem;
+  margin-bottom: 0.2rem;
+}
+
+#content-to-print h2 {
+  font-size: 1.2rem;
+}
+#content-to-print h3 {
+  font-size: 1rem;
+}
+.personal-info {
+  margin-bottom: 1.5rem;
+}
+.personal-info .contact {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 1rem;
+  margin-bottom: 1rem;
+}
+.personal-info .contact > div {
+  display: flex;
+  gap: 0.2rem;
+  align-items: center;
+  height: 25px;
+  font-size: 1rem;
+  color: var(--bodyGray);
+}
+
+.contact img {
+  height: 90%;
+}
+
+#content-to-print h2.subtitle {
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 0.5rem;
+  margin-bottom: 0.8rem;
+}
+
+/* work experience */
+.category-wrapper {
+  margin: 2rem 0;
+}
+.category-wrapper header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 0.5rem;
+}
+
+.category {
+  margin: 1rem 0;
+}
+
+.category .date,
+.category .company {
+  font-size: medium;
+  color: var(--bodyGray);
+}
+
+.category p {
+  font-size: 1rem;
+  margin-top: 0.25rem;
+}
+
+/* skills */
+
+.skills {
+  display: flex;
+  gap: 0.5rem;
+}
+.skills span {
+  padding: 4px 8px;
+  background: #ececf0;
+  border-radius: 32px;
+  font-size: medium;
+}

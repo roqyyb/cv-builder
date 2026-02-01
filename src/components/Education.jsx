@@ -1,4 +1,5 @@
 import deleteIcon from "../assets/icons8-delete-100.png";
+import "../styles/Education.css";
 
 export default function Education({ onDelete }) {
   return (

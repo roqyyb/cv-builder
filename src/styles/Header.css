@@ -1,8 +1,13 @@
-header {
+header.main-header {
   height: 60px;
   border-bottom: 1px solid #ccc;
   margin-bottom: 1rem;
   background: white;
+
+  position: fixed;
+  left: 0;
+  top: 0;
+  width: 100%;
 }
 
 #header {
@@ -11,7 +16,6 @@ header {
   justify-content: space-between;
   align-items: center;
   padding: 0.5rem 1rem;
-  max-width: 1300px;
   margin: 0 auto;
 }
 

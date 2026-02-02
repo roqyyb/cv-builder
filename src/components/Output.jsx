@@ -4,18 +4,16 @@ import OutputSection from "./OutputSection";
 import OutputSubsection from "./OutputSubsection";
 import OutputPersonalInfo from "./OutputPersonalInfo";
 
-export default function Output({ personalData }) {
+export default function Output({ personalData, exList }) {
   return (
     <div id="content-to-print">
       <OutputPersonalInfo {...personalData} />
 
-      <OutputSection title="Work Experience">
-        <OutputSubsection
-          title={"Software Engineer"}
-          category={"Tech Corp"}
-          desc={"Key description etc..."}
-        />
-      </OutputSection>
+      {exList.map((ex) => (
+        <OutputSection key={ex.id} title="Work Experience">
+          <OutputSubsection {...ex} />
+        </OutputSection>
+      ))}
 
       <OutputSection title="Education">
         <OutputSubsection title={"Degree"} category={"Institution Name"} />

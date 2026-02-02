@@ -2,6 +2,7 @@
   padding: 1.5rem;
   background-color: white;
   border-radius: 8px;
+  border: 1px solid #ccc;
 }
 
 #content-to-print h2.name {
@@ -81,4 +82,21 @@
   background: #ececf0;
   border-radius: 32px;
   font-size: medium;
+}
+
+@media print {
+  body * {
+    visibility: hidden; /* Hide everything by default */
+  }
+  #content-to-print,
+  #content-to-print * {
+    visibility: visible; /* Show the specific div and its children */
+  }
+  #content-to-print {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    border: none;
+  }
 }

@@ -2,13 +2,7 @@ import { useState } from "react";
 
 import "../styles/PersonalInfo.css";
 
-export default function PersonalInfo() {
-  const [name, setName] = useState("");
-  const [email, setEmail] = useState("");
-  const [phone, setPhone] = useState("");
-  const [location, setLocation] = useState("");
-  const [professionalSummary, setProfessionalSummary] = useState("");
-
+export default function PersonalInfo({ onChangePersonalData, personalData }) {
   return (
     <section className="card">
       <div className="header">
@@ -17,8 +11,8 @@ export default function PersonalInfo() {
       <div className="input-group">
         <label htmlFor="name">Full Name</label>
         <input
-          value={name}
-          onChange={(e) => setName(e.target.value)}
+          value={personalData.name}
+          onChange={(e) => onChangePersonalData(e.target.id, e.target.value)}
           type="text"
           id="name"
           placeholder="Roqeeb Oladokun"
@@ -28,8 +22,8 @@ export default function PersonalInfo() {
       <div className="input-group">
         <label htmlFor="email">email</label>
         <input
-          value={email}
-          onChange={(e) => setEmail(e.target.value)}
+          value={personalData.email}
+          onChange={(e) => onChangePersonalData(e.target.id, e.target.value)}
           type="text"
           id="email"
           placeholder="example@email.com"
@@ -39,8 +33,8 @@ export default function PersonalInfo() {
       <div className="input-group">
         <label htmlFor="phone">Phone</label>
         <input
-          value={phone}
-          onChange={(e) => setPhone(e.target.value)}
+          value={personalData.phone}
+          onChange={(e) => onChangePersonalData(e.target.id, e.target.value)}
           type="phone"
           id="phone"
           placeholder="123456789"
@@ -50,8 +44,8 @@ export default function PersonalInfo() {
       <div className="input-group">
         <label htmlFor="location">Location</label>
         <input
-          value={location}
-          onChange={(e) => setLocation(e.target.value)}
+          value={personalData.location}
+          onChange={(e) => onChangePersonalData(e.target.id, e.target.value)}
           type="text"
           id="location"
           placeholder="Lagos, Nigeria"
@@ -61,10 +55,10 @@ export default function PersonalInfo() {
       <div className="input-group">
         <label htmlFor="job-summary">Professional summary</label>
         <textarea
-          value={professionalSummary}
-          onChange={(e) => setProfessionalSummary(e.target.value)}
+          value={personalData.summary}
+          onChange={(e) => onChangePersonalData(e.target.id, e.target.value)}
           name=""
-          id="job-summary"
+          id="summary"
           placeholder="A brief summary of your professional summary and goals..."
           required
         ></textarea>

@@ -3,15 +3,17 @@ import locationIcon from "../assets/icons8-location-100.png";
 import phoneIcon from "../assets/icons8-phone-100.png";
 
 export default function OutputPersonalInfo({
+  name,
   email,
   phone,
   location,
-  jobSummary,
+  summary,
 }) {
+  console.log("personal data", summary);
   return (
     <div className="personal-info">
       <header>
-        <h2 className="name">Roqeeb Oladokun</h2>
+        <h2 className="name">{name || "Your Name"}</h2>
         <div className="contact">
           <div className="email">
             <img src={emailIcon} alt="" className="icon" />{" "}
@@ -29,7 +31,7 @@ export default function OutputPersonalInfo({
       </header>
       <footer>
         <h2 className="subtitle">Professional Summary</h2>
-        <p className="details">{jobSummary || "professional summary"}</p>
+        <p className="details">{summary || "professional summary"}</p>
       </footer>
     </div>
   );

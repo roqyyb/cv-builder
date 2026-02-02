@@ -4,10 +4,10 @@ import OutputSection from "./OutputSection";
 import OutputSubsection from "./OutputSubsection";
 import OutputPersonalInfo from "./OutputPersonalInfo";
 
-export default function Output() {
+export default function Output({ personalData }) {
   return (
     <div id="content-to-print">
-      <OutputPersonalInfo email={""} phone={""} location={"Ibadan, Nigeria"} />
+      <OutputPersonalInfo {...personalData} />
 
       <OutputSection title="Work Experience">
         <OutputSubsection

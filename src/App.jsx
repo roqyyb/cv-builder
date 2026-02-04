@@ -17,6 +17,39 @@ function App() {
   });
 
   const [exList, setExList] = useState([]);
+  const [edList, setEdList] = useState([]);
+
+  function handleAddEducation() {
+    const newEd = {
+      id: crypto.randomUUID(),
+      degree: "",
+      institution: "",
+      from: "",
+      to: "",
+      desc: "",
+    };
+
+    setEdList([...edList, newEd]);
+  }
+
+  function handleDeleteEducation(id) {
+    const newList = edList.filter((ed) => ed.id !== id);
+    setEdList(newList);
+  }
+
+  function handleEducationDataChange(e, edID) {
+    setEdList((oldList) => {
+      const newList = oldList.map((ed) => {
+        if (ed.id === edID) {
+          // console.log(e.target.id, e.target.value);
+          return { ...ed, [e.target.id]: e.target.value };
+        }
+        return ed;
+      });
+
+      return newList;
+    });
+  }
 
   function handleAddExperience() {
     const newEx = {
@@ -69,11 +102,16 @@ function App() {
             exList={exList}
             onExListDataChange={handleExListDataChange}
           />
-          <EducationList />
+          <EducationList
+            onAddEducation={handleAddEducation}
+            onDeleteEducation={handleDeleteEducation}
+            edList={edList}
+            onEducationListChange={handleEducationDataChange}
+          />
           <Skills />
         </main>
         <aside>
-          <Output personalData={personalData} exList={exList} />
+          <Output personalData={personalData} exList={exList} edList={edList} />
         </aside>
       </div>
     </div>

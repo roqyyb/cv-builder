@@ -1,4 +1,4 @@
-export default function Skills() {
+export default function Skills({ onChangeSkills }) {
   return (
     <section className="card">
       <div className="header">
@@ -9,6 +9,7 @@ export default function Skills() {
         <textarea
           name="skills"
           id="skills"
+          onChange={onChangeSkills}
           placeholder="Javascript, React, Typescript, Node.js, Pyhton, SQL"
         ></textarea>
       </div>

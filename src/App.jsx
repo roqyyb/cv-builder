@@ -18,6 +18,14 @@ function App() {
 
   const [exList, setExList] = useState([]);
   const [edList, setEdList] = useState([]);
+  const [skills, setSkills] = useState([]);
+
+  function handleSkillsChange(e) {
+    const value = e.target.value;
+
+    const newSkills = value.split(",");
+    setSkills(newSkills);
+  }
 
   function handleAddEducation() {
     const newEd = {
@@ -108,10 +116,15 @@ function App() {
             edList={edList}
             onEducationListChange={handleEducationDataChange}
           />
-          <Skills />
+          <Skills onChangeSkills={handleSkillsChange} />
         </main>
         <aside>
-          <Output personalData={personalData} exList={exList} edList={edList} />
+          <Output
+            personalData={personalData}
+            exList={exList}
+            edList={edList}
+            skills={skills}
+          />
         </aside>
       </div>
     </div>
